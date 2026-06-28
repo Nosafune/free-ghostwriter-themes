@@ -1,0 +1,157 @@
+{
+  "name": "Free Ghostwriter Themes",
+  "source": "Nosafune Free Scrivener Themes v1.0.0 Original 30",
+  "theme_count": 30,
+  "themes": [
+    {
+      "file": "themes/mani_katti.json",
+      "name": "Mani Katti",
+      "source_suffix": "mani_katti"
+    },
+    {
+      "file": "themes/mav_buster.json",
+      "name": "Mav Buster",
+      "source_suffix": "mav_buster"
+    },
+    {
+      "file": "themes/majima.json",
+      "name": "Majima No Aniki",
+      "source_suffix": "majima"
+    },
+    {
+      "file": "themes/night_tropics.json",
+      "name": "Night Tropics",
+      "source_suffix": "night_tropics"
+    },
+    {
+      "file": "themes/sovereign.json",
+      "name": "Sovereign",
+      "source_suffix": "sovereign"
+    },
+    {
+      "file": "themes/commoner_king.json",
+      "name": "Commoner King",
+      "source_suffix": "commoner_king"
+    },
+    {
+      "file": "themes/amberlight.json",
+      "name": "Amberlight",
+      "source_suffix": "amberlight"
+    },
+    {
+      "file": "themes/abyssal.json",
+      "name": "Abyssal",
+      "source_suffix": "abyssal"
+    },
+    {
+      "file": "themes/moss.json",
+      "name": "Moss",
+      "source_suffix": "moss"
+    },
+    {
+      "file": "themes/noir.json",
+      "name": "Noir",
+      "source_suffix": "noir"
+    },
+    {
+      "file": "themes/synthwave.json",
+      "name": "Synthwave",
+      "source_suffix": "synthwave"
+    },
+    {
+      "file": "themes/bloodglass.json",
+      "name": "Bloodglass",
+      "source_suffix": "bloodglass"
+    },
+    {
+      "file": "themes/occult.json",
+      "name": "Occult",
+      "source_suffix": "occult"
+    },
+    {
+      "file": "themes/scorned_and_damned.json",
+      "name": "Scorned and Damned",
+      "source_suffix": "scorned_and_damned"
+    },
+    {
+      "file": "themes/copper_terminal.json",
+      "name": "Copper Terminal",
+      "source_suffix": "copper_terminal"
+    },
+    {
+      "file": "themes/frostbound.json",
+      "name": "Frostbound",
+      "source_suffix": "frostbound"
+    },
+    {
+      "file": "themes/cosmic_nebula.json",
+      "name": "Cosmic Nebula",
+      "source_suffix": "cosmic_nebula"
+    },
+    {
+      "file": "themes/volcanic.json",
+      "name": "Volcanic",
+      "source_suffix": "volcanic"
+    },
+    {
+      "file": "themes/sakura.json",
+      "name": "Sakura",
+      "source_suffix": "sakura"
+    },
+    {
+      "file": "themes/sunflower.json",
+      "name": "Sunflower",
+      "source_suffix": "sunflower"
+    },
+    {
+      "file": "themes/el_catedral.json",
+      "name": "El Catedral",
+      "source_suffix": "el_catedral"
+    },
+    {
+      "file": "themes/scholars_den.json",
+      "name": "Scholar's Den",
+      "source_suffix": "scholars_den"
+    },
+    {
+      "file": "themes/art_deco.json",
+      "name": "Art Deco",
+      "source_suffix": "art_deco"
+    },
+    {
+      "file": "themes/bluegray_folio.json",
+      "name": "Bluegray Folio",
+      "source_suffix": "bluegray_folio"
+    },
+    {
+      "file": "themes/arroyo.json",
+      "name": "Adobe Arroyo",
+      "source_suffix": "arroyo"
+    },
+    {
+      "file": "themes/tempest.json",
+      "name": "Tempest",
+      "source_suffix": "tempest"
+    },
+    {
+      "file": "themes/mystify.json",
+      "name": "Mystify",
+      "source_suffix": "mystify"
+    },
+    {
+      "file": "themes/toxin.json",
+      "name": "Toxin",
+      "source_suffix": "toxin"
+    },
+    {
+      "file": "themes/dark_clubhouse.json",
+      "name": "Dark Clubhouse",
+      "source_suffix": "dark_clubhouse"
+    },
+    {
+      "file": "themes/salva_la_reina.json",
+      "name": "Salva la Reina",
+      "source_suffix": "salva_la_reina"
+    }
+  ]
+}

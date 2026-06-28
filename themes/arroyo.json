@@ -1,0 +1,28 @@
+{
+  "dark": {
+    "accent": "#C05E27",
+    "background": "#E6C09A",
+    "block": "#7C8F4C",
+    "cursor": "#2C1A10",
+    "emphasis": "#7C8F4C",
+    "error": "#83231C",
+    "foreground": "#2C1A10",
+    "heading": "#C05E27",
+    "link": "#C7703C",
+    "markup": "#866847",
+    "selection": "#DFAE85"
+  },
+  "light": {
+    "accent": "#C05E27",
+    "background": "#E6C09A",
+    "block": "#7C8F4C",
+    "cursor": "#2C1A10",
+    "emphasis": "#7C8F4C",
+    "error": "#83231C",
+    "foreground": "#2C1A10",
+    "heading": "#C05E27",
+    "link": "#C7703C",
+    "markup": "#866847",
+    "selection": "#DFAE85"
+  }
+}
